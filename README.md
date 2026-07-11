@@ -29,6 +29,7 @@ NoteVault-Secure-Notes-App
 2. Open the project folder.
 3. Double-click **index.html**.
 No installation required.
+Default password : admin123
 ## 📸 Project Output
 ### Login Page
 ![Login](screenshots/login.png)
