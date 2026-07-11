@@ -1,5 +1,9 @@
 # 🔐 NoteVault - Secure Notes App
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge)](https://srisakshi-12.github.io/NoteVault-Secure-Notes-App/) 
+[![GitHub](https://img.shields.io/badge/View%20Source-GitHub-black?style=for-the-badge&logo=github)](https://github.com/SRISAKSHI-12/NoteVault-Secure-Notes-App)
+
+A password-protected notes application built using HTML, CSS, and JavaScript.
 A responsive and password-protected notes application built using HTML, CSS, and JavaScript.
 ## ✨ Features
 - 🔐 Password Protected Login
